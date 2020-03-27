@@ -1,23 +1,28 @@
 # Welcome to the COVID-19 Generalized Linear Model Project
 
-## Data Sources - Wiki
-
 Created on: 03/26/2020
 
 Modified on: 03/26/2020
 
 ## Purpose
 
-This wiki page serves as an index of available data sources worldwide. 
+This wiki page serves as an index of available resources, including visualization best practices, major and supplementary data sources, and newly-released packages. 
+
+## Tracker Best Practices
+
+- 1Point3Acres [COVID-19 in US and Canada](https://coronavirus.1point3acres.com/en)
+
+- Johns Hopkins CSSE [Coronavirus COVID-19 Global Cases by CSSE](https://www.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6)
+
+- nCov2019 Package [Coronavirus COVID-19 outbreak statistics and forecast](http://www.bcloud.org/e/)
+
+- 91-DIVOC [An interactive visualization of the exponential spread of COVID-19](http://91-divoc.com/pages/covid-visualization/?from=groupmessage&isappinstalled=0)
+
+- coronavirus Package [Coronavirus Dashboard](https://ramikrispin.github.io/coronavirus_dashboard/)
+
+- Bing [新型冠状病毒肺炎追踪](https://bing.com/covid)
 
 ## Major Data Sources
-
-### 1Point3Acres
-
-[COVID-19 in US and Canada](https://coronavirus.1point3acres.com/en)
-
-- Trusted data source
-- Updates daily
 
 ### The COVID Tracking Project
 
@@ -42,6 +47,20 @@ Publication: [An interactive web-based dashboard to track COVID-19 in real time,
 
 [JHU CSSE](https://systems.jhu.edu/)
 
+### Wikipedia - US States
+
+[List of US States](https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States_by_population)
+
+### Wikipedia - US Counties
+
+[List of US Counties](https://en.wikipedia.org/wiki/List_of_United_States_counties_and_county_equivalents)
+
+## Supplementary Data Sources
+
+### USA Facts
+
+[Coronavirus in the United States: Mapping the COVID-19 outbreak](https://usafacts.org/visualizations/coronavirus-covid-19-spread-map/)
+
 ### Covid-19 Drive-Thru Location Tracking
 
 Author: [@Ning_Catsnail](https://twitter.com/Ning_Catsnail)
@@ -50,9 +69,7 @@ Stable Spreadsheet: [Covid-19 Drive Thru Location Tracking](https://docs.google.
 
 - Update to date: 03/16/2020
 
-Data Entrance: [WIP COVID-19 Testing Locations](https://docs.google.com/spreadsheets/d/1cnvNjWRxqE_WHSekbM9mC9OtSSx5Jws4Ngot3N-NE5s/edit#gid=0)
-
-## Supplementary Data Sources
+Manual Data Entrance: [WIP COVID-19 Testing Locations](https://docs.google.com/spreadsheets/d/1cnvNjWRxqE_WHSekbM9mC9OtSSx5Jws4Ngot3N-NE5s/edit#gid=0)
 
 ### nCov2019 Package
 
@@ -74,8 +91,18 @@ Data Entrance: [WIP COVID-19 Testing Locations](https://docs.google.com/spreadsh
 [Tencent SARS-COV-2 website](https://news.qq.com/zt2020/page/feiyan.htm)
 
 - Real-time updates
-- Data source: 
-    - [Tencent News](https://new.qq.com/ch/antip/)
+- Data source:
+  - [Tencent News](https://new.qq.com/ch/antip/)
+
+## Policy Sources
+
+- [National Governors Association](https://www.nga.org/coronavirus/#states) 
+  - Tracked federal and states policy updates based on time series
+  - spreadsheet available for download
+
+- [KFF, State Data and Policy Actions to Address Coronavirus](https://www.kff.org/health-costs/issue-brief/state-data-and-policy-actions-to-address-coronavirus/#sources)
+  - Summary on state testing data, healthcare capacity and policy actions
+  - CSV available for download
 
 ## Packages
 
@@ -117,3 +144,5 @@ data("coronavirus")
 # Div Version
 devtools::install_github("RamiKrispin/coronavirus")
 ```
+
+
