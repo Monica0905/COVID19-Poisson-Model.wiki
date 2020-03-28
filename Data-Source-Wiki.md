@@ -112,13 +112,23 @@ Manual Data Entrance: [WIP COVID-19 Testing Locations](https://docs.google.com/s
   - spreadsheet available for download
 
 - [United States Department of Agriculture - Economic Research Service](https://www.ers.usda.gov/data-products/county-level-data-sets/download-data/) 
-  - Educational attainment
-    Unemployment and median household income
-    Poverty estimates
+  - Educational attainment                                                                                                       
+    Unemployment and median household income                                                                                                                                                  
+    Poverty estimates                                                                                                                
     Population estimates (total population, birth and death, international and domestic migrants)
   - Latest year available: 2018
   - spreadsheet available for download
 
+- [The Institute for Health Metrics and Evaluation (IHME)](http://www.healthdata.org/us-county-profiles) 
+  - US County Profiles:                                                                      
+    Mortality rates for select causes, life expectancy, and prevalence of select risk factors
+  - Latest year available: 2014
+  - PDF document for each county
+
+- [Area Health Resources Files](https://data.hrsa.gov/topics/health-workforce/ahrf) 
+  - Health professions, health facilities, utilization, expenditures
+  - Latest year available: 2017
+  - spreadsheet available for download
 
 ## Packages
 
