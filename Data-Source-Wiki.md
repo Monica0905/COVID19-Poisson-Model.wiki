@@ -104,6 +104,14 @@ Manual Data Entrance: [WIP COVID-19 Testing Locations](https://docs.google.com/s
   - Summary on state testing data, healthcare capacity and policy actions
   - CSV available for download
 
+## Census / Demographic Sources
+
+- [Census Bureau](https://www.census.gov/data/tables/time-series/demo/popest/2010s-counties-detail.html) 
+  - Annual County Resident Population Estimates by Age, Sex, Race, and Hispanic Origin
+  - Latest year available: 2018
+  - spreadsheet available for download
+
+
 ## Packages
 
 ### nCov2019
