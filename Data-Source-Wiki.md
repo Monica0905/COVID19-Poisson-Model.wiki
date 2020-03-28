@@ -107,7 +107,15 @@ Manual Data Entrance: [WIP COVID-19 Testing Locations](https://docs.google.com/s
 ## Census / Demographic Sources
 
 - [Census Bureau](https://www.census.gov/data/tables/time-series/demo/popest/2010s-counties-detail.html) 
-  - Annual County Resident Population Estimates by Age, Sex, Race, and Hispanic Origin
+  - County Resident Population Estimates by Age, Sex, Race, and Hispanic Origin
+  - Latest year available: 2018
+  - spreadsheet available for download
+
+- [United States Department of Agriculture - Economic Research Service](https://www.ers.usda.gov/data-products/county-level-data-sets/download-data/) 
+  - Educational attainment
+    Unemployment and median household income
+    Poverty estimates
+    Population estimates (total population, birth and death, international and domestic migrants)
   - Latest year available: 2018
   - spreadsheet available for download
 
