@@ -126,10 +126,15 @@ Manual Data Entrance: [WIP COVID-19 Testing Locations](https://docs.google.com/s
   - Latest year available: 2014
   - PDF document for each county
 
-- [Area Health Resources Files](https://data.hrsa.gov/topics/health-workforce/ahrf) 
+- [Area Health Resources Files (AHRF)](https://data.hrsa.gov/topics/health-workforce/ahrf) 
   - Health professions, health facilities, utilization, expenditures
   - Latest year available: 2017
   - SAS/ASCII dataset available for download
+
+- [County Health Rankings](https://drive.google.com/drive/folders/1xZDBQJFxCApj7UhAkjtrmrHnOwtgRvye?usp=sharing)
+  - Primary care physicians
+  - The data come from Area Health Resources Files (AHRF), but might be easier to read because the AHRF dataset is large and complex
+  - Need to download the data for each state respectively
 
 ## Packages
 
