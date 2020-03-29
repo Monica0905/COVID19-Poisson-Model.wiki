@@ -102,6 +102,9 @@ Manual Data Entrance: [WIP COVID-19 Testing Locations](https://docs.google.com/s
   - Summary on state testing data, healthcare capacity and policy actions
   - CSV available for download
 
+- [The Trace, How Coronavirus Shutdowns Are Affecting Gun Stores in Each State](https://www.thetrace.org/2020/03/coronavirus-gun-store-closures-state-map/)
+  - Gun store shut down policies by state
+
 ## Census / Demographic Sources
 
 - [Census Bureau](https://www.census.gov/data/tables/time-series/demo/popest/2010s-counties-detail.html) 
@@ -126,7 +129,7 @@ Manual Data Entrance: [WIP COVID-19 Testing Locations](https://docs.google.com/s
 - [Area Health Resources Files](https://data.hrsa.gov/topics/health-workforce/ahrf) 
   - Health professions, health facilities, utilization, expenditures
   - Latest year available: 2017
-  - spreadsheet available for download
+  - SAS/ASCII dataset available for download
 
 ## Packages
 
