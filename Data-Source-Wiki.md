@@ -2,8 +2,6 @@
 
 Created on: 03/26/2020
 
-Modified on: 03/26/2020
-
 ## Purpose
 
 This wiki page serves as an index of available resources, including visualization best practices, major and supplementary data sources, and newly-released packages. 
