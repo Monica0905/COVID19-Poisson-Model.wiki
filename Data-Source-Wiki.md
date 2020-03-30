@@ -20,6 +20,8 @@ This wiki page serves as an index of available resources, including visualizatio
 
 - Bing [新型冠状病毒肺炎追踪](https://bing.com/covid)
 
+- Esri [Time Series Map](https://apl.esri.com/jg/COVID19/index.html?adumkts=social&utm_source=social&aduc=social&adum=external&aduca=social_trends&adusf=twitter&adut=7a413535-21b6-4dba-92d5-00633ba089e3)
+
 ## Primarily Data Sources
 
 ### The COVID Tracking Project
@@ -112,17 +114,17 @@ Manual Data Entrance: [WIP COVID-19 Testing Locations](https://docs.google.com/s
   - Latest year available: 2018
   - spreadsheet available for download
 
-- [United States Department of Agriculture - Economic Research Service](https://www.ers.usda.gov/data-products/county-level-data-sets/download-data/) 
-  - Educational attainment                                                                                                       
-    Unemployment and median household income                                                                                                                                                  
-    Poverty estimates                                                                                                                
-    Population estimates (total population, birth and death, international and domestic migrants)
+- [United States Department of Agriculture - Economic Research Service](https://www.ers.usda.gov/data-products/county-level-data-sets/download-data/)
+  - Educational attainment
+  - Unemployment and median household income
+  - Poverty estimates
+  - Population estimates (total population, birth and death, international and domestic migrants)
   - Latest year available: 2018
   - spreadsheet available for download
 
 - [The Institute for Health Metrics and Evaluation (IHME)](http://www.healthdata.org/us-county-profiles) 
-  - US County Profiles:                                                                      
-    Mortality rates for select causes, life expectancy, and prevalence of select risk factors
+  - US County Profiles:
+    - Mortality rates for select causes, life expectancy, and prevalence of select risk factors
   - Latest year available: 2014
   - PDF document for each county
 
@@ -176,5 +178,3 @@ data("coronavirus")
 # Div Version
 devtools::install_github("RamiKrispin/coronavirus")
 ```
-
-
