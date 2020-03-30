@@ -20,7 +20,7 @@ This wiki page serves as an index of available resources, including visualizatio
 
 - Bing [新型冠状病毒肺炎追踪](https://bing.com/covid)
 
-## Major Data Sources
+## Primarily Data Sources
 
 ### The COVID Tracking Project
 
