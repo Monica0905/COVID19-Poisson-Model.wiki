@@ -114,6 +114,11 @@ Manual Data Entrance: [WIP COVID-19 Testing Locations](https://docs.google.com/s
   - Latest year available: 2018
   - spreadsheet available for download
 
+- [Census Bureau - USA Counties](https://www.census.gov/library/publications/2011/compendia/usa-counties-2011.html#LND) 
+  - County land areas (for computing population density)
+  - Latest year available: 2010
+  - spreadsheet available for download
+
 - [United States Department of Agriculture - Economic Research Service](https://www.ers.usda.gov/data-products/county-level-data-sets/download-data/)
   - Educational attainment
   - Unemployment and median household income
